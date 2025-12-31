@@ -1,0 +1,66 @@
+{
+  "intents": [
+    {
+      "name": "speed",
+      "embeddings": [0.0, 0.0, 0.0],
+      "examples": [
+        "hızım ne",
+        "kaç km hızla gidiyorum",
+        "hızımı söyle",
+        "mevcut hız"
+      ]
+    },
+    {
+      "name": "rpm",
+      "embeddings": [0.0, 0.0, 0.0],
+      "examples": [
+        "devir ne",
+        "rpm kaç",
+        "motor devri",
+        "kaç devir"
+      ]
+    },
+    {
+      "name": "temperature",
+      "embeddings": [0.0, 0.0, 0.0],
+      "examples": [
+        "motor sıcaklığı",
+        "sıcaklık ne",
+        "motor ne kadar sıcak",
+        "soğutma sıcaklığı"
+      ]
+    },
+    {
+      "name": "status",
+      "embeddings": [0.0, 0.0, 0.0],
+      "examples": [
+        "araç durumu",
+        "durum ne",
+        "nasıl gidiyor",
+        "her şey normal mi"
+      ]
+    },
+    {
+      "name": "greeting",
+      "embeddings": [0.0, 0.0, 0.0],
+      "examples": [
+        "merhaba",
+        "selam",
+        "hey jarvis",
+        "nasılsın"
+      ]
+    },
+    {
+      "name": "help",
+      "embeddings": [0.0, 0.0, 0.0],
+      "examples": [
+        "yardım",
+        "ne yapabilirsin",
+        "komutlar",
+        "ne diyebilirim"
+      ]
+    }
+  ],
+  "note": "Embeddings değerleri MiniLM modeli ile üretilmeli ve buraya eklenmelidir. Bu dosya sadece şablon olarak bırakılmıştır."
+}
+

@@ -1,0 +1,36 @@
+name: Build and Release APK
+
+on:
+  push:
+    tags:
+      - 'v*'  # v1.0, v1.1, v2.0 gibi tag'ler için tetiklenir
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v3
+      
+    - name: Set up JDK 17
+      uses: actions/setup-java@v3
+      with:
+        distribution: 'temurin'
+        java-version: '17'
+        
+    - name: Grant execute permission for gradlew
+      run: chmod +x gradlew
+      
+    - name: Build APK
+      run: ./gradlew assembleRelease
+      
+    - name: Upload APK to Release
+      uses: svenstaro/upload-release-action@v2
+      with:
+        repo_token: ${{ secrets.GITHUB_TOKEN }}
+        file: app/build/outputs/apk/release/app-release.apk
+        tag: ${{ github.ref }}
+        overwrite: true
+        release_name: Release ${{ github.ref_name }}
+

@@ -1,0 +1,9 @@
+{
+  "versionCode": 2,
+  "versionName": "1.1",
+  "downloadUrl": "https://your-server.com/downloads/jarvis-v1.1.apk",
+  "minVersionCode": 1,
+  "releaseNotes": "Yeni özellikler eklendi:\n- Hata düzeltmeleri\n- Performans iyileştirmeleri",
+  "forceUpdate": false
+}
+
